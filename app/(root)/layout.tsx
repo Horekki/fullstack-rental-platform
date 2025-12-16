@@ -1,22 +1,25 @@
+import { Header } from "@/shared/components/shared";
 import type { Metadata } from "next";
 
-import { Header } from "@/components/shared/header";
+
 
 export const metadata: Metadata = {
   title: "DealHome | Главная",
 };
 
-export default function RootLayout({
+export default function HomeLayout({
   children,
+  modal,
 }: Readonly<{
   children: React.ReactNode;
+  modal: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <main className="min-h-screen">
-        <Header />
-        {children}
-      </main>
-    </html>
+
+    <main className="min-h-screen">
+      <Header />
+      {children}
+      {modal}
+    </main>
   );
 }

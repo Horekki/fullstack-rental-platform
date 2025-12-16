@@ -1,23 +1,14 @@
-import { Container, Filters, FlatsGroupList, Title, TopBar } from "@/components/shared";
-import { Button } from "@/components/ui/button";
-import { prisma } from "@/prisma/prisma-client";
+import { Container, Filters, FlatsGroupList, Title, TopBar } from "@/shared/components/shared";
+import { Suspense } from "react";
+import { findFlats, GetSearchParams } from "@/shared/lib/find-flats";
 
-// export default function Home() {
-export default async function Home() {
-  const categories = await prisma.category.findMany({
-    include: {
-      flats: {
-        include: {
-          facilities: true,
-        }
-      }
-    }
-  })
+export default async function Home({ searchParams }: { searchParams: GetSearchParams }) {
+  const resolvedSearchParams = await searchParams;
+  const categories = await findFlats(resolvedSearchParams);
 
-  // console.log(categories[0].flats);
+
 
   return <>
-
     <Container className="mt-10">
       <Title text="Аренда квартир" size="lg" className="font-extrabold" />
     </Container>
@@ -27,7 +18,9 @@ export default async function Home() {
       <div className="flex gap-[80px]">
         {/* Фильтрация */}
         <div className="w-[250px]">
-          <Filters />
+          <Suspense>
+            <Filters />
+          </Suspense>
         </div>
 
         {/* Список товаров */}
@@ -45,33 +38,10 @@ export default async function Home() {
                 )
               ))
             }
-            {/* <FlatsGroupList
-              title={"Квартиры в аренду"}
-              items={[
-                {
-                  id: 1,
-                  name: "Квартира",
-                  price: 1000,
-                  imageUrl: "https://avatars.mds.yandex.net/i?id=dfa66914531b1f425d25a542eab460a2_l-4589571-images-thumbs&n=13"
-                },
-              ]}
-              categoryId={1}
-            /> */}
-            {/* <FlatCard id={0} name={"Квартира"} price={1000} imageUrl={"https://static.realt.by/thumb/c/430x374/ef82c4ff84bc29639191357d72d9d1b7/1t/h/r2001310dh1t/1e750c9b86.jpg"} /> */}
           </div>
         </div>
 
       </div>
     </Container>
-
-
-    <div className="h-[50vh]"></div>
-    <Button variant={"default"}>Корзина</Button>
-    <Button variant={"destructive"}>Корзина</Button>
-    <Button variant={"outline"}>Корзина</Button>
-    <Button variant={"secondary"}>Корзина</Button>
-    <Button variant={"ghost"}>Корзина</Button>
-    <Button variant={"link"}>Корзина</Button>
-    <div className="h-[80vh]"></div>
   </>;
 }

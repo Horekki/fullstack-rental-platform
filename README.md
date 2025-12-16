@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏠 DealHome | Fullstack Platform
 
-## Getting Started
+`Fullstack` `TypeScript` `Next.js` `Real Estate` `Booking System`
 
-First, run the development server:
+## 📸 Screenshots
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![Главная страница](/screenshots/main.png)
+![Страница избранного](/screenshots/favorite.png)
+![Страница входа](/screenshots/login.png)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠 Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Frontend:** Next.js 14, TypeScript, Tailwind CSS  
+**Backend:** Next.js API Routes, Prisma ORM  
+**Database:** PostgreSQL  
+**Authentication:** NextAuth.js  
+**Deployment:** Vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Features
 
-## Learn More
+- Property search with filters (price, location, amenities)
+- Interactive booking calendar
+- User authentication & profiles
+- Admin dashboard for property management
+- Responsive design for all devices
+- Real-time availability updates
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# 🏠 DealHome | Платформа для аренды недвижимости
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`Fullstack` `TypeScript` `Next.js` `Недвижимость` `Система бронирования`
 
-## Deploy on Vercel
+## 📸 Скриншоты
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+![Главная страница](/screenshots/main.png)
+![Страница избранного](/screenshots/favorite.png)
+![Страница входа](/screenshots/login.png)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠 Стек технологий
+
+**Фронтенд:** Next.js 14, TypeScript, Tailwind CSS  
+**Бэкенд:** Next.js API Routes, Prisma ORM  
+**База данных:** PostgreSQL  
+**Аутентификация:** NextAuth.js  
+**Деплой:** Vercel
+
+## ✨ Функциональность
+
+- Поиск недвижимости с фильтрами (цена, локация, удобства)
+- Интерактивный календарь бронирования
+- Аутентификация пользователей и профили
+- Админ-панель для управления объектами
+- Адаптивный дизайн
+- Обновление доступности в реальном времени
