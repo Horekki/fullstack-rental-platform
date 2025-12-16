@@ -31,12 +31,6 @@
 
 `Fullstack` `TypeScript` `Next.js` `Недвижимость` `Система бронирования`
 
-## 📸 Скриншоты
-
-![Главная страница](/screenshots/main.png)
-![Страница избранного](/screenshots/favorite.png)
-![Страница входа](/screenshots/login.png)
-
 ## 🛠 Стек технологий
 
 **Фронтенд:** Next.js 14, TypeScript, Tailwind CSS  
